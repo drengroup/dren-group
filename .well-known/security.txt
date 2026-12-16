@@ -1,0 +1,4 @@
+Contact: mailto:info@dren.group
+Expires: 2027-12-16T00:00:00.000Z
+Preferred-Languages: es, en
+Canonical: https://dren.group/.well-known/security.txt
